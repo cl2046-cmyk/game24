@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- 装饰为原创卡通插画。米老鼠、蜡笔小新等均属版权角色，本页未使用其造型；若需特定 IP 请向权利人取得授权。 -->
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>欢乐 24 点 · 25 关闯关</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Noto+Sans+SC:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/game24.css" />
+  </head>
+  <body>
+    <div class="game24-bg" aria-hidden="true"></div>
+    <div class="floating-icons" aria-hidden="true">
+      <span class="float-emoji float-emoji--1">📺</span>
+      <span class="float-emoji float-emoji--2">🎨</span>
+      <span class="float-emoji float-emoji--3">⭐</span>
+      <span class="float-emoji float-emoji--4">🎈</span>
+      <span class="float-emoji float-emoji--5">🍿</span>
+      <span class="float-emoji float-emoji--6">✨</span>
+    </div>
+
+    <div class="decor decor--left" aria-hidden="true">
+      <img
+        class="mascot"
+        src="images/game24-mascot.svg"
+        width="200"
+        height="260"
+        alt=""
+        decoding="async"
+      />
+    </div>
+    <div class="decor decor--right" aria-hidden="true">
+      <img
+        class="mascot mascot--flip"
+        src="images/game24-mascot-mint.svg"
+        width="200"
+        height="280"
+        alt=""
+        decoding="async"
+      />
+    </div>
+
+    <main class="game24">
+      <header class="game24-header">
+        <div class="game24-header__row">
+          <img
+            class="game24-header__mascot"
+            src="images/game24-mascot.svg"
+            width="72"
+            height="94"
+            alt=""
+            decoding="async"
+          />
+          <h1 class="game24-title">欢乐 24 点</h1>
+        </div>
+      </header>
+
+      <section id="screenIntro" class="panel panel--intro">
+        <button type="button" class="btn btn--primary" id="btnStart">开始闯关</button>
+      </section>
+
+      <section id="screenPlay" class="panel panel--play" hidden>
+        <div class="hud">
+          <div class="hud-block hud-block--stage">
+            <span class="hud-label">当前学段</span>
+            <span class="hud-value hud-value--small" id="hudStage">小学 · 第 1/4 关</span>
+            <span class="hud-badge" id="hudBadge" hidden></span>
+          </div>
+          <div class="hud-block hud-block--timer" id="hudTimerBlock">
+            <span class="hud-label">剩余时间</span>
+            <span class="hud-value hud-value--time" id="hudTime">3:00</span>
+          </div>
+        </div>
+
+        <p class="hint" id="hintText">先点一个数字，再点运算，再点另一个数字。</p>
+
+        <div class="tiles" id="tileRow" role="group" aria-label="数字牌"></div>
+
+        <div class="ops" role="group" aria-label="运算">
+          <button type="button" class="btn-op" data-op="+" aria-label="加">+</button>
+          <button type="button" class="btn-op" data-op="-" aria-label="减">−</button>
+          <button type="button" class="btn-op" data-op="*" aria-label="乘">×</button>
+          <button type="button" class="btn-op" data-op="/" aria-label="除">÷</button>
+        </div>
+
+        <div class="toolbar">
+          <button type="button" class="btn btn--ghost" id="btnUndo" disabled>撤销一步</button>
+          <button type="button" class="btn btn--ghost" id="btnResetLevel">重开本关</button>
+        </div>
+      </section>
+
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    </main>
+
+    <div id="celebrationLayer" class="celebration" hidden aria-hidden="true">
+      <div class="celebration__flash"></div>
+      <div class="celebration__fireworks" id="fireworksRoot"></div>
+      <div class="celebration__grad-wrap" id="gradCapLayer" hidden>
+        <svg
+          class="celebration__grad-cap"
+          viewBox="0 0 200 160"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path d="M100 8 L188 52 L100 96 L12 52 Z" fill="#4a6cf7" />
+          <ellipse cx="100" cy="52" rx="92" ry="18" fill="#6b8cff" />
+          <rect x="12" y="52" width="176" height="14" rx="4" fill="#3d5ae0" />
+          <ellipse cx="100" cy="118" rx="72" ry="22" fill="#ffd54f" />
+          <ellipse cx="100" cy="112" rx="68" ry="18" fill="#ffe082" />
+          <circle cx="158" cy="118" r="10" fill="#ffecb3" stroke="#ffb300" stroke-width="2" />
+          <path d="M158 118 L168 128" stroke="#ffb300" stroke-width="3" stroke-linecap="round" />
+        </svg>
+        <p class="celebration__grad-text">升学考试通过！</p>
+      </div>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <h2 id="modalTitle" class="modal-title">提示</h2>
+        <p id="modalBody" class="modal-body"></p>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+
+    <script src="js/game24.js"></script>
+  </body>
+</html>

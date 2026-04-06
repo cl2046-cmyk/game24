@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" role="img" aria-label="">
+  <!-- 原创卡通小鼠形象，非任何商业 IP -->
+  <defs>
+    <linearGradient id="m-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8c5dc" />
+      <stop offset="100%" stop-color="#8b9dc4" />
+    </linearGradient>
+    <linearGradient id="m-ear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4ddf0" />
+      <stop offset="100%" stop-color="#f0b8c8" />
+    </linearGradient>
+  </defs>
+  <!-- tail -->
+  <path
+    d="M158 200 Q195 185 188 150 Q182 120 165 135"
+    fill="none"
+    stroke="#7a8aaf"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <!-- body -->
+  <ellipse cx="100" cy="210" rx="52" ry="42" fill="url(#m-body)" />
+  <!-- ears -->
+  <ellipse cx="48" cy="72" rx="28" ry="34" fill="url(#m-body)" transform="rotate(-18 48 72)" />
+  <ellipse cx="152" cy="72" rx="28" ry="34" fill="url(#m-body)" transform="rotate(18 152 72)" />
+  <ellipse cx="48" cy="78" rx="14" ry="18" fill="url(#m-ear)" transform="rotate(-18 48 78)" />
+  <ellipse cx="152" cy="78" rx="14" ry="18" fill="url(#m-ear)" transform="rotate(18 152 78)" />
+  <!-- head -->
+  <ellipse cx="100" cy="118" rx="58" ry="62" fill="url(#m-body)" />
+  <!-- snout -->
+  <ellipse cx="100" cy="132" rx="32" ry="28" fill="#e8ecf5" />
+  <ellipse cx="100" cy="128" rx="10" ry="8" fill="#f5a8b8" />
+  <!-- eyes -->
+  <ellipse cx="78" cy="108" rx="14" ry="18" fill="#ffffff" />
+  <ellipse cx="122" cy="108" rx="14" ry="18" fill="#ffffff" />
+  <ellipse cx="80" cy="106" rx="8" ry="11" fill="#3d6fd4" />
+  <ellipse cx="124" cy="106" rx="8" ry="11" fill="#3d6fd4" />
+  <circle cx="82" cy="104" r="3" fill="#fff" />
+  <circle cx="126" cy="104" r="3" fill="#fff" />
+  <!-- whiskers -->
+  <path d="M38 124 L12 118 M38 132 L8 132 M38 140 L12 146" stroke="#a8b4cc" stroke-width="2" stroke-linecap="round" />
+  <path d="M162 124 L188 118 M162 132 L192 132 M162 140 L188 146" stroke="#a8b4cc" stroke-width="2" stroke-linecap="round" />
+  <!-- smile -->
+  <path d="M88 148 Q100 158 112 148" fill="none" stroke="#6b7a9c" stroke-width="2.5" stroke-linecap="round" />
+  <!-- scarf -->
+  <path
+    d="M52 168 Q100 188 148 168 L152 178 Q100 202 48 178 Z"
+    fill="#4a90d9"
+  />
+  <path d="M120 175 L135 210 L125 212 L112 182 Z" fill="#3a7bc8" />
+  <!-- arms -->
+  <ellipse cx="58" cy="198" rx="16" ry="22" fill="url(#m-body)" transform="rotate(-25 58 198)" />
+  <ellipse cx="142" cy="198" rx="16" ry="22" fill="url(#m-body)" transform="rotate(25 142 198)" />
+</svg>
